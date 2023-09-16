@@ -45,9 +45,3 @@ Here you can find everything you need for this project!
    - [Test Summary](https://github.com/ddrangers/Tourify/wiki/API-Testing#test-summary)
        - [User Stress Testing](https://github.com/ddrangers/Tourify/wiki/API-Testing#user-stress-testing)
        - [Code Logic Validation Testing](https://github.com/ddrangers/Tourify/wiki/API-Testing#code-logic-validation-testing)
-
-
-
-
-
-
