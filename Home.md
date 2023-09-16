@@ -4,7 +4,7 @@ Here you can find everything you need for this project!
 
 - :house: [Home](Home)
 
-- [Project Introduction](Project-Introduction)
+- 🌟 : [Project Introduction](Project-Introduction)
    - [Introduction & Overview](Project-Introduction##Introduction-&-Overview)
    - [Project Structure](https://github.com/ddrangers/Tourify/wiki/Project-Introduction#project-structure)
    - [System Component Flow](https://github.com/ddrangers/Tourify/wiki/Project-Introduction#system-component-flow)
