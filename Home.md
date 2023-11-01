@@ -6,9 +6,9 @@ Here you can find everything you need for this project!
 
 - 🌟 : [Project Introduction](Project-Introduction)
    - [Introduction & Overview](Project-Introduction##Introduction-&-Overview)
-   - [Project Structure](https://github.com/ddrangers/Tourify/wiki/Project-Introduction#project-structure)
-   - [System Component Flow](https://github.com/ddrangers/Tourify/wiki/Project-Introduction#system-component-flow)
-   - [Running the Application](https://github.com/ddrangers/Tourify/wiki/Project-Introduction#running-the-application)
+   - [Project Structure](https://github.com/ddrangers/Tourify-Backend/wiki/Project-Introduction#project-structure)
+   - [System Component Flow](https://github.com/ddrangers/Tourify-Backend/wiki/Project-Introduction#system-component-flow)
+   - [Running the Application](https://github.com/ddrangers/Tourify-Backend/wiki/Project-Introduction#running-the-application)
 
 - [Spring Boot](Spring-Boot)
    - [Dependencies](https://github.com/ddrangers/Tourify/wiki/Spring-Boot#dependencies)
